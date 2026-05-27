@@ -1,0 +1,24 @@
+# 知识库便携包（构建产物，按需重新生成）
+/us-stock-knowledge-portable.md
+
+# 参考图片（体积大 ~18MB，二进制文件，不放 git）
+/references/images/
+
+# 本地文章索引导出文件
+/.patreon-index.json
+/.patreon-index.json.bak
+/.zsxq-index.json
+/.live-summary-index.json
+
+# 临时清理/检测报告
+/references/_cleanup_result.txt
+/references/_contradiction_report.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
